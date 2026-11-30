@@ -14,7 +14,3 @@
 - 代表性方法：World Models、PlaNet、MuZero、Dreamer、I-JEPA、V-JEPA 2、GAIA-1、Genie 与 UniSim
 - World Model 与 Agent 的结合：观察、状态维护、模拟候选动作、比较结果、执行与反馈
 - 评估维度与主要挑战：视觉质量、时序连贯性、世界状态一致性、物理有效性、动作可控性与闭环任务效用
-
-## 分享材料
-
-- [World Models 组会分享 PDF](./World_Models_组会分享.pdf)
