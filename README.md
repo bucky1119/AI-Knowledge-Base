@@ -18,3 +18,4 @@
 | 2025-06-24 | Week 3 | 第3组 | 沈成、李树堉 | Loop + agent提示词模板 分享 | [查看报告](./reports/2026-05-25-writing-polish-Skill分享和MCP分享/) |
 | 2026-07-20 | Week 3 | 第3组 | 沈成、李树堉 | Long-Horizon Agents + Agent上下文压缩技术与Headroom | [查看报告](./reports/2026-7-20-Long-Horizon%20Agents/) |
 | 2026-10-12 | Week 1 | 第1组 | 超博 | Jev 与 System-One Models：从语言生成到结构化决策 | [查看报告](./reports/2026-10-12-jev-system-one/) |
+| 2026-11-30 | — | — | 超博 | World Models：从预测未来到模拟世界 | [查看报告](./reports/2026-11-30-world-models/) |
