@@ -18,8 +18,8 @@
 | 2026-06-24 | Week 3 | 第3组 | 沈成、李树堉 | Loop + agent提示词模板 分享 | [查看报告](./reports/2026-06-24-Loop-Engineering/) |
 | 2026-07-20 | Week 3 | 第3组 | 沈成、李树堉 | Long-Horizon Agents + Agent上下文压缩技术与Headroom | [查看报告](./reports/2026-07-20-Long-Horizon%20Agents/) |
 | 2026-07-20 | — | 第1组 | 万阳 | Unlimited-OCR：面向长文档的一次性长程解析 | [查看报告](./reports/2026-07-20-Unlimited-OCR/) |
-| 2026-08-17 | — | — | — | TencentDB Agent Memory：Agent 长期记忆与知识资产管理平台 | [查看报告](./reports/2026-08-17-TencentDB-Agent-Memory/) |
-| 2026-08-17 | — | — | — | Firecrawl：面向 AI Agent 的网页数据工具 | [查看报告](./reports/2026-08-17-firecrawl/) |
+| 2026-08-17 | — | — | 万阳 | TencentDB Agent Memory：Agent 长期记忆与知识资产管理平台 | [查看报告](./reports/2026-08-17-TencentDB-Agent-Memory/) |
+| 2026-08-17 | — | — | 李树堉 | Firecrawl：面向 AI Agent 的网页数据工具 | [查看报告](./reports/2026-08-17-firecrawl/) |
 | 2026-10-12 | Week 1 | 第1组 | 超博 | Jev 与 System-One Models：从语言生成到结构化决策 | [查看报告](./reports/2026-10-12-jev-system-one/) |
 | 2026-10-12 | — | — | 陈思光 | 从“参考图”到“可编辑论文矢量图”：GPT + Codex + draw.io 的 AI 辅助科研绘图工作流 | [查看报告](./reports/2026-10-12从“参考图”到“可编辑论文矢量图”：GPT%20+%20Codex%20+%20draw.io%20的%20AI%20辅助科研绘图工作流/) |
 | 2026-10-19 | — | — | 张潇 | 从 Ontology 到 OAG：面向 Agent 的业务知识建模与应用 | [查看报告](./reports/2026-10.19-从%20Ontology%20到%20OAG：面向%20Agent%20的业务知识建模与应用/) |
