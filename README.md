@@ -27,3 +27,5 @@
 | 2026-11-23 | — | — | 沈成 | T3 Code：统一管理 Codex / Claude Code 的多助手协作工作台 | [查看报告](./reports/2026-11-23%20T3%20code/) |
 | 2026-11-23 | — | — | 赵文杰 | Automated Weak-to-Strong Researcher：可自动迭代的 AI 科研系统 | [查看报告](./reports/2026-11-23Automated%20Weak-to-Strong%20Researcher/) |
 | 2026-11-30 | — | — | 超博 | World Models：从预测未来到模拟世界 | [查看报告](./reports/2026-11-30-world-models/) |
+| 2026-11-30 | — | — | 王雨欣 | Cursor + Context7 MCP + Playwright MCP 的智能体工具调用实践 | [查看报告](./reports/2026-11-30-cursor-context7-playwright-mcp/) |
+| 2026-12-21 | — | — | 王雨欣 | Cleanlab 开源项目分析与数据集错标筛查实践 | [查看报告](./reports/2026-12-21-cleanlab/) |
